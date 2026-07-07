@@ -1,0 +1,14 @@
+{
+  "language_idx": 1,
+  "tts_enabled": true,
+  "landmarks": true,
+  "sensitivity": 1,
+  "threshold": 0.7,
+  "auto_threshold": true,
+  "grammar_correct": false,
+  "show_analytics": true,
+  "stride": 1,
+  "theme": "cyberpunk",
+  "detection_cooldown": 4.3,
+  "tts_cooldown": 4.2
+}

@@ -1,0 +1,41 @@
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments and local secrets
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Raw collected training data is large and not needed to run the app.
+my_asl_data/
+
+# Runtime output and personal session artifacts
+recordings/
+session_logs/
+transcript_*.txt
+*.log
+*.tmp
+temp/
+
+# IDE / OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Accidental nested checkout/copy
+handspeak-asl-recognition/
