@@ -28,17 +28,17 @@ HandSpeak is a real-time American Sign Language (ASL) recognition desktop applic
 
 ```text
 .
-├── Assets/sign_videos/              # Reference videos for supported signs
-├── Code/
-│   ├── application.py               # Main desktop application
-│   ├── collect.py                   # Webcam data collection tool
-│   └── asl_personal_training_v3.ipynb
-├── images/                          # EDA and training visualisations
-├── models/                          # Trained model and model metadata
-├── reports/                         # Evaluation outputs
-├── settings/                        # Default app settings
-├── requirements.txt
-└── README.md
+|-- Assets/sign_videos/              # Reference videos for supported signs
+|-- Code/
+|   |-- application.py               # Main desktop application
+|   |-- collect.py                   # Webcam data collection tool
+|   `-- asl_personal_training_v3.ipynb
+|-- images/                          # EDA and training visualisations
+|-- models/                          # Trained model and model metadata
+|-- reports/                         # Evaluation outputs
+|-- settings/                        # Default app settings
+|-- requirements.txt
+`-- README.md
 ```
 
 ## Requirements
@@ -84,6 +84,14 @@ python Code/collect.py
 ```
 
 The collector saves new recordings into `my_asl_data/`. That folder is ignored by Git because raw training data can become large.
+
+## Dataset
+
+The raw training dataset is hosted separately on Hugging Face:
+
+https://huggingface.co/datasets/Livinesh/handspeak-asl-dataset
+
+Download the dataset archive from Hugging Face and extract it into the project root as `my_asl_data/` if you want to inspect the training samples or retrain the model.
 
 ## Train the Model
 

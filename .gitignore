@@ -20,6 +20,7 @@ env/
 
 # Raw collected training data is large and not needed to run the app.
 my_asl_data/
+my_asl_data*.zip
 
 # Runtime output and personal session artifacts
 recordings/
